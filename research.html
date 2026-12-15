@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f9fc"><meta name="description" content="JobBridge deep research: market signals, job data supply, candidate trust, AI principles, privacy and launch validation.">
+    <title>
+      Research & Product Strategy — JobBridge
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="report-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="JobBridge home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>jobbridge</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html#how-it-works">How it works</a><a href="index.html#opportunities">Explore roles</a><a href="index.html#features">Career tools</a><a href="research.html" aria-current="page">Our research</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme"><span class="theme-icon" aria-hidden="true">☾</span></button><a class="button button-small button-outline header-cta" href="index.html#opportunities">Explore JobBridge<span>↘</span></a>
+      </div>
+    </header>
+    <main id="top">
+      <section class="report-hero">
+        <div class="wrap">
+          <a class="back-link" href="index.html">← Back to JobBridge</a>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span> Product research · Version 1.1 · 14 December 2026
+          </div>
+          <h1>
+            A better job search<br><span>starts with the right evidence.</span>
+          </h1>
+          <p>
+            This research translates JobBridge's product specification into a focused product direction. It separates market evidence from assumptions and turns the biggest unknowns into decisions the team can test.
+          </p>
+          <div class="report-meta">
+            <span>DESK RESEARCH</span><span>GLOBAL CONTEXT</span><span>PRIMARY VALIDATION PENDING</span>
+          </div>
+        </div>
+      </section>
+      <div class="wrap report-layout">
+        <aside class="report-toc">
+          <strong>IN THIS BRIEF</strong><a href="#readout">Executive readout</a><a href="#market">Market & user signals</a><a href="#supply">Job supply</a><a href="#alternatives">Competitive alternatives</a><a href="#matching">AI, matching & fairness</a><a href="#privacy">Privacy & compliance</a><a href="#business">Business model</a><a href="#mvp">MVP & metrics</a><a href="#validation">Validation plan</a><a href="sources.html">Source register ↗</a>
+        </aside>
+        <article class="report-content">
+          <div class="report-callout" id="readout">
+            <span class="callout-icon">✳</span>
+            <div>
+              <strong>Executive readout</strong>
+              <p>
+                JobBridge addresses a recognizable workflow problem: candidates search across fragmented sources, interpret role requirements, tailor materials, and try to keep track of what happens next. A candidate-side workspace could make that process clearer. Demand, data access, retention, and willingness to pay remain unvalidated.
+              </p>
+            </div>
+          </div>
+          <p class="report-intro">
+            The first product advantage should be reliability and clarity, not the size of a feature list. Job data rights and freshness are the biggest gating dependency. AI can support a candidate's judgement, but a generic fit percentage risks implying certainty that resumes and job descriptions cannot support.
+          </p>
+          <div class="decision-grid">
+            <div>
+              <span>01</span><strong>Choose a narrow entry point</strong><small>One geography and one or two role families.</small>
+            </div>
+            <div>
+              <span>02</span><strong>Prove permitted supply</strong><small>Fresh, relevant postings with traceable source rights.</small>
+            </div>
+            <div>
+              <span>03</span><strong>Show the evidence</strong><small>Role requirements beside user-provided information.</small>
+            </div>
+            <div>
+              <span>04</span><strong>Test return value</strong><small>See whether candidates come back to take a next step.</small>
+            </div>
+          </div>
+          <section class="report-section" id="market">
+            <div class="report-kicker">
+              01 — MARKET & USER SIGNALS
+            </div>
+            <h2>
+              Job-search friction is a credible problem. Product fit still needs proof.
+            </h2>
+            <p>
+              LinkedIn's 2025 global survey reported that nearly three in five respondents expected to look for a job during 2025 and that 64% of surveyed HR professionals felt job hunting had become harder. Indeed's 2025 candidate research reported that 71% of surveyed candidates had used or encountered AI in the job-search or hiring process. These figures are directional: they reflect survey samples and provider-specific methods, not a complete census of candidates or proof of JobBridge demand.
+            </p>
+            <p>
+              OECD's 2025 analysis describes ongoing skills mismatch and a move toward skills-first labor-market approaches. LinkedIn's skills-based hiring report examines how candidate pools can change when skills are considered. These sources support testing clearer skill evidence and transferable-skill presentation. They do not validate a single universal compatibility score.
+            </p>
+            <div class="evidence-table">
+              <div>
+                <b>Evidence signal</b><b>Product implication</b>
+              </div>
+              <div>
+                <span>Search feels difficult in survey research.</span><span>Test relevance and useful next steps, not listing volume.</span>
+              </div>
+              <div>
+                <span>Candidates already encounter AI.</span><span>Make assistance reviewable, grounded, and easy to correct.</span>
+              </div>
+              <div>
+                <span>Employers discuss skills-first approaches.</span><span>Show evidence and uncertainty; missing keywords are not proof of missing ability.</span>
+              </div>
+            </div>
+            <p class="research-caveat">
+              Evidence boundary: published reports can frame hypotheses; only direct user research and live product outcomes can validate JobBridge's proposition.
+            </p>
+          </section>
+          <section class="report-section" id="supply">
+            <div class="report-kicker">
+              02 — JOB DATA & MARKET ACCESS
+            </div>
+            <h2>
+              Job supply is the product's first hard dependency.
+            </h2>
+            <p>
+              A search experience without fresh, relevant, permitted opportunities is not a differentiator. Google Search Central's job-posting guidance includes accuracy and expiry expectations, including removing a filled role. LinkedIn's terms restrict automated collection absent authorization; its job-posting API is designed for authorized clients and partners. Public visibility should never be treated as permission to reuse content.
+            </p>
+            <h3>
+              Recommended supply sequence
+            </h3>
+            <ol>
+              <li>
+                Start with a small employer-authorized or licensed catalog in one role cluster and geography.
+              </li>
+              <li>
+                Use direct employer submissions, ATS or career-page integrations with permission, licensed data providers, public employment services with reuse rights, and approved partners.
+              </li>
+              <li>
+                Store source identity, original URL, rights basis, last successful check, expiry, verification method, duplicate key, and correction history.
+              </li>
+              <li>
+                When a listing cannot be confirmed open, show its last check and route the candidate to the original source, or quarantine it.
+              </li>
+              <li>
+                Measure supply quality at the listing level before promising global coverage.
+              </li>
+            </ol>
+            <div class="metric-chips">
+              <span>Open/valid rate</span><span>Median freshness</span><span>Duplicate rate</span><span>Apply-link success</span><span>Role/location coverage</span><span>Cost per active listing</span>
+            </div>
+            <p>
+              <strong>Go/no-go:</strong> no broad job-inventory promise until source permissions, coverage, update cadence, and unit costs are proven.
+            </p>
+          </section>
+          <section class="report-section" id="alternatives">
+            <div class="report-kicker">
+              03 — COMPETITIVE ALTERNATIVES
+            </div>
+            <h2>
+              Build around the gaps between tools.
+            </h2>
+            <p>
+              Large job boards already have employer relationships and broad discovery. Resume builders help with presentation. Spreadsheets and notes are flexible trackers. General AI assistants can draft career materials. JobBridge should not try to out-scale those products at launch.
+            </p>
+            <div class="alternative-grid">
+              <div>
+                <b>Job boards</b>
+                <p>
+                  Broad inventory and alerts
+                </p>
+                <small>Potential gap: cross-source continuity and transparent provenance</small>
+              </div>
+              <div>
+                <b>Resume tools</b>
+                <p>
+                  Templates and editing
+                </p>
+                <small>Potential gap: traceable connection from role requirements to user-approved edits</small>
+              </div>
+              <div>
+                <b>Spreadsheets</b>
+                <p>
+                  Flexible application logs
+                </p>
+                <small>Potential gap: lightweight capture, reminders, and role context together</small>
+              </div>
+              <div>
+                <b>General AI</b>
+                <p>
+                  Flexible drafting
+                </p>
+                <small>Potential gap: grounded workflow, user controls, and career-context history</small>
+              </div>
+            </div>
+            <p>
+              <strong>Positioning hypothesis:</strong> “A clearer job search, from finding a credible role to keeping your next step organized.” Validate this against users' actual workflows before making a differentiation claim.
+            </p>
+          </section>
+          <section class="report-section" id="matching">
+            <div class="report-kicker">
+              04 — AI, MATCHING & FAIRNESS
+            </div>
+            <h2>
+              Turn the score into an explanation.
+            </h2>
+            <p>
+              The product specification proposes weights for skills, experience, education, role relevance, and preferences. Those weights are starting assumptions, not validated measurements. Resumes omit relevant experience, job descriptions vary in quality, and a missing phrase can mean missing data rather than missing capability.
+            </p>
+            <h3>
+              Safer first version
+            </h3>
+            <ul>
+              <li>
+                Extract explicit role requirements and distinguish required from preferred only where the posting supports it.
+              </li>
+              <li>
+                Map user-provided evidence to each requirement, and show missing profile information separately from contradictory evidence.
+              </li>
+              <li>
+                Prefer an evidence checklist over an aggregate percentage. If a score is tested, name it as an estimated profile-to-posting overlap, explain its limits, and allow corrections.
+              </li>
+              <li>
+                Never present it as an interview or hiring probability, employability rating, or hard pass threshold.
+              </li>
+              <li>
+                Keep candidate guidance separate from employer-side screening, ranking, or selection.
+              </li>
+              <li>
+                Ground resume suggestions in user-confirmed information; preserve the original and show edits before saving.
+              </li>
+            </ul>
+            <div class="report-callout pale">
+              <span class="callout-icon">!</span>
+              <div>
+                <strong>Regulatory signal</strong>
+                <p>
+                  The EU AI Act lists certain recruitment and candidate-evaluation systems as high-risk. Regulation (EU) 2026/1744 updated the implementation schedule; Annex III high-risk obligations are scheduled from 2 December 2027. Classification depends on the system's intended use and implementation. Design for fairness and traceability now, and get market-specific legal advice.
+                </p>
+              </div>
+            </div>
+          </section>
+          <section class="report-section" id="privacy">
+            <div class="report-kicker">
+              05 — PRIVACY & GLOBAL READINESS
+            </div>
+            <h2>
+              Career data is personal data with real consequences.
+            </h2>
+            <p>
+              Resumes, job-search intent, contact details, career history, salary preferences, and work eligibility can expose people to risk. The product brief already calls for deletion and export, protected documents, access controls, audit logs, and data minimization. These should shape the architecture and interface from the start.
+            </p>
+            <ul>
+              <li>
+                Make eligibility and salary fields optional, explain their purpose, and define a retention period.
+              </li>
+              <li>
+                Separate public-profile fields from private notes, application history, and uploaded files.
+              </li>
+              <li>
+                Explain what resume processing does, which providers receive data, and how users can control and delete it.
+              </li>
+              <li>
+                Threat-model cross-account access, storage links, support access, vendor processors, logs, and backups.
+              </li>
+              <li>
+                Plan launch-country rules across privacy, consumer protection, employment, and AI use before release.
+              </li>
+            </ul>
+            <p>
+              India's DPDP Act and 2025 Rules have phased commencement. The official 13 November 2025 notification sets different start points for specified provisions at publication, one year, and eighteen months. Determine exact applicable duties against the current notifications, rules, and product facts; do not treat the schedule as one all-or-nothing date.
+            </p>
+          </section>
+          <section class="report-section" id="business">
+            <div class="report-kicker">
+              06 — BUSINESS MODEL
+            </div>
+            <h2>
+              Prove repeat value before pricing the promise.
+            </h2>
+            <p>
+              The specification's candidate subscriptions are price hypotheses, not validated rates. Local purchasing power, payment habits, taxes, competing alternatives, and AI costs vary. Avoid gating access to a job opportunity or promising placement. First establish that people repeatedly value relevant alerts, saved-job continuity, grounded resume help, or interview practice.
+            </p>
+            <p>
+              Test acquisition through communities, educational and career partners, and employer-source relationships before assuming paid advertising will work. Later revenue could include a candidate subscription or employer/institution tools, but only if those models preserve candidate trust and do not turn private data into a product.
+            </p>
+          </section>
+          <section class="report-section" id="mvp">
+            <div class="report-kicker">
+              07 — MVP & SUCCESS MEASURES
+            </div>
+            <h2>
+              One useful loop is enough to start learning.
+            </h2>
+            <div class="loop-strip">
+              <span>Set preferences</span><i>→</i><span>Find a credible role</span><i>→</i><span>Understand the fit</span><i>→</i><span>Save or apply</span><i>→</i><span>Track the next step</span>
+            </div>
+            <p>
+              Build only the smallest version needed to test that loop: a compact profile, a narrow authorized catalog, search and filters, source-labelled detail pages, save/unsave, a lightweight tracker, and an evidence-based role comparison. Add resume upload only after secure processing, correction, and deletion are dependable.
+            </p>
+            <div class="evidence-table metric-table">
+              <div>
+                <b>Measure</b><b>Guardrail</b>
+              </div>
+              <div>
+                <span>Useful discovery rate</span><span>Sample relevance and open status by source, role, and location.</span>
+              </div>
+              <div>
+                <span>Apply-link success</span><span>Separate source outages from stale listings.</span>
+              </div>
+              <div>
+                <span>Explanation usefulness</span><span>Track corrections and false confidence as well as ratings.</span>
+              </div>
+              <div>
+                <span>Weekly meaningful action</span><span>Pair with repeat use and reported user value.</span>
+              </div>
+              <div>
+                <span>Freshness / expiry</span><span>Set source-specific service levels and publish denominators.</span>
+              </div>
+            </div>
+          </section>
+          <section class="report-section" id="validation">
+            <div class="report-kicker">
+              08 — VALIDATION PLAN
+            </div>
+            <h2>
+              Research the real workflow before scaling the build.
+            </h2>
+            <ol>
+              <li>
+                <strong>Problem interviews:</strong> 20–30 active or recent job seekers across a small number of segments; ask participants to walk through actual recent behavior.
+              </li>
+              <li>
+                <strong>Employer/source conversations:</strong> 5–10 recruiters or employers; document source permissions and update workflows, not just verbal enthusiasm.
+              </li>
+              <li>
+                <strong>Prototype tests:</strong> test discovery, source transparency, role explanation, resume suggestions, save/apply tracking, and privacy controls.
+              </li>
+              <li>
+                <strong>Data pilot:</strong> run an authorized small catalog for several weeks and measure freshness, coverage, duplicate rate, and link success.
+              </li>
+              <li>
+                <strong>Repeat-use beta:</strong> observe whether users return for a useful update or tracker action before building advanced AI features.
+              </li>
+            </ol>
+            <div class="gate-grid">
+              <div>
+                <span>PROBLEM</span>
+                <p>
+                  Recurring high-cost friction in a coherent segment.
+                </p>
+              </div>
+              <div>
+                <span>SUPPLY</span>
+                <p>
+                  Written rights and measurable coverage for a narrow catalog.
+                </p>
+              </div>
+              <div>
+                <span>TRUST</span>
+                <p>
+                  Users understand limits and can correct the evidence.
+                </p>
+              </div>
+              <div>
+                <span>RETENTION</span>
+                <p>
+                  Users return for updates or progress tracking.
+                </p>
+              </div>
+              <div>
+                <span>ECONOMICS</span>
+                <p>
+                  Plausible service and acquisition cost relative to value.
+                </p>
+              </div>
+            </div>
+            <p class="research-caveat">
+              Do not interpret interview enthusiasm or stated willingness to pay as proof of retention or conversion. Record contradictory evidence and the conditions that would change the thesis.
+            </p>
+          </section>
+          <section class="report-section open-questions">
+            <div class="report-kicker">
+              QUESTIONS TO ANSWER NEXT
+            </div>
+            <ol>
+              <li>
+                Which geography and role family can we serve with permitted, fresh listings?
+              </li>
+              <li>
+                Which existing tools do candidates combine today, and what would earn a place in that routine?
+              </li>
+              <li>
+                Is the strongest initial outcome discovery, resume confidence, or application organization?
+              </li>
+              <li>
+                Do candidates find an evidence checklist clearer than a percentage score?
+              </li>
+              <li>
+                Which acquisition channel can reach active job seekers at sustainable cost?
+              </li>
+              <li>
+                What would make the team stop, narrow, or change the product thesis?
+              </li>
+            </ol>
+            <a class="button button-primary" href="sources.html">Explore the source register<span>→</span></a><a class="button button-outline" href="index.html#opportunities">Return to JobBridge<span>↗</span></a>
+          </section>
+        </article>
+      </div>
+    </main>
+    <footer class="report-footer">
+      <div class="wrap">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>jobbridge</span></a>
+        <p>
+          Product research, not legal, investment, or labor-market forecasting advice. Review changing market and regulatory information before launch.
+        </p>
+        <div>
+          <a href="sources.html">Source register</a><a href="index.html">Product website</a><span>© 2026 JobBridge</span>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js">
+    </script>
+  </body>
+</html>
